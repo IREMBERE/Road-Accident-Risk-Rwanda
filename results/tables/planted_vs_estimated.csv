@@ -1,0 +1,44 @@
+variable,level,planted,estimated
+other_party,Pedestrian,1.814,1.772
+other_party,Bicycle,0.414,0.315
+other_party,Motorcycle,0.114,0.043
+other_party,None (single vehicle),-0.286,-0.449
+other_party,Truck,-0.486,-0.405
+other_party,Car,-0.786,-1.024
+other_party,Bus/minibus,-0.786,-0.253
+vehicle_primary,Motorcycle,0.529,0.384
+vehicle_primary,Bicycle,0.429,0.678
+vehicle_primary,Truck,0.029,0.28
+vehicle_primary,Minibus/taxi,-0.171,-0.087
+vehicle_primary,Car,-0.271,-0.084
+vehicle_primary,Bus,-0.271,-0.264
+vehicle_primary,Other,-0.271,-0.907
+helmet_worn,No,0.6,0.664
+helmet_worn,Yes,-0.3,-0.24
+helmet_worn,Not applicable,-0.3,-0.424
+lighting,Dark night,0.4,0.537
+lighting,Street-lit night,0.0,-0.161
+lighting,Dawn/Dusk,-0.1,0.05
+lighting,Daylight,-0.3,-0.426
+weather,Rain,0.2,0.467
+weather,Clear,-0.1,-0.287
+weather,Fog,-0.1,-0.18
+road_condition,Wet,0.125,0.023
+road_condition,Dry,-0.125,-0.023
+speed_limit,80,0.55,0.484
+speed_limit,60,0.15,-0.027
+speed_limit,50,-0.35,-0.118
+speed_limit,40,-0.35,-0.34
+road_class,National road,0.25,0.427
+road_class,Rural road,0.25,0.301
+road_class,Urban street,-0.25,-0.34
+road_class,Main road,-0.25,-0.388
+alcohol_suspected,Yes,0.4,0.483
+alcohol_suspected,No,-0.4,-0.483
+speeding_suspected,Yes,0.35,0.407
+speeding_suspected,No,-0.35,-0.407
+province,Kigali City,-0.2,-0.037
+province,Eastern,0.05,0.232
+province,Northern,0.05,0.054
+province,Southern,0.05,-0.083
+province,Western,0.05,-0.166

@@ -1,0 +1,11 @@
+feature_set,model,threshold,precision,recall,f1,false_alarms,missed_serious
+A,Logistic Regression (class weights),0.3,0.314,0.858,0.46,225,17
+A,Logistic Regression (class weights),0.4,0.356,0.775,0.488,168,27
+A,Logistic Regression (class weights),0.5,0.389,0.675,0.494,127,39
+A,Logistic Regression (class weights),0.6,0.459,0.567,0.507,80,52
+A,Logistic Regression (class weights),0.7,0.534,0.458,0.493,48,65
+B,Gradient Boosting (class weights),0.3,0.223,0.917,0.359,383,10
+B,Gradient Boosting (class weights),0.4,0.26,0.783,0.391,267,26
+B,Gradient Boosting (class weights),0.5,0.31,0.542,0.394,145,55
+B,Gradient Boosting (class weights),0.6,0.369,0.342,0.355,70,79
+B,Gradient Boosting (class weights),0.7,0.477,0.175,0.256,23,99

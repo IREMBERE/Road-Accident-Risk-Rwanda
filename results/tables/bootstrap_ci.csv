@@ -1,0 +1,9 @@
+feature_set,model,metric,estimate,ci_low,ci_high
+A,Logistic Regression (class weights),recall,0.675,0.596,0.762
+A,Logistic Regression (class weights),precision,0.389,0.323,0.457
+A,Logistic Regression (class weights),f1,0.494,0.425,0.56
+A,Logistic Regression (class weights),roc_auc,0.792,0.751,0.834
+B,Gradient Boosting (class weights),recall,0.542,0.45,0.626
+B,Gradient Boosting (class weights),precision,0.31,0.247,0.371
+B,Gradient Boosting (class weights),f1,0.394,0.323,0.458
+B,Gradient Boosting (class weights),roc_auc,0.674,0.619,0.729

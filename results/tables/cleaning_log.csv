@@ -1,0 +1,17 @@
+step,issue,rows_affected,action,reason
+1,Exact duplicate rows (same crash_id and all values),30,"Dropped, keeping the first copy",A crash must be counted once; duplicates would also leak between train and test sets
+2,Missing severity (target),21,Dropped these rows,A supervised model cannot learn from or be tested on an unknown label
+3,"Inconsistent capitalisation in vehicle_primary (e.g. 'CAR', 'car', 'Car')",89,Mapped every variant to one standard label,One category must have one spelling or it is counted as several
+4,Impossible driver ages (below 16 or above 90),6,Set driver_age to missing; kept the rest of the row,"Values like 0, 5, 150 or 210 are data-entry errors; the other fields are still valid"
+5,Latitude and longitude swapped (outside Rwanda),5,Swapped them back,Rwanda lies at about latitude -1 to -3 and longitude 29 to 31; swapped points would appear in the wrong country
+6,Date and time stored as one text column,2979,"Converted to a date-time and created year, month, hour, weekday, weekend flag and hour_band",Needed to study when crashes happen (time patterns)
+7,Missing values in weather (5.0%),149,Filled with the category 'Unknown',Keeps every row; 'Unknown' stays visible instead of being guessed
+7,Missing values in road_condition (8.1%),240,Filled with the category 'Unknown',Keeps every row; 'Unknown' stays visible instead of being guessed
+7,Missing values in lighting (4.0%),118,Filled with the category 'Unknown',Keeps every row; 'Unknown' stays visible instead of being guessed
+7,Missing values in junction (3.0%),90,Filled with the category 'Unknown',Keeps every row; 'Unknown' stays visible instead of being guessed
+7,Missing values in driver_gender (1.9%),58,Filled with the category 'Unknown',Keeps every row; 'Unknown' stays visible instead of being guessed
+7,Missing values in alcohol_suspected (7.0%),210,Filled with the category 'Unknown',Keeps every row; 'Unknown' stays visible instead of being guessed
+7,Missing values in helmet_worn (3.9%),116,Filled with the category 'Unknown',Keeps every row; 'Unknown' stays visible instead of being guessed
+8,Missing driver_age (original blanks plus the impossible values set to missing),274,Kept as missing for EDA; flag age_missing added; the model fills the median using training rows only,Avoids inventing ages and avoids leaking test information
+9,Binary target needed,2979,"Created grievous_or_fatal (1 = Serious/grievous or Fatal, 0 = Damage only or Minor injury)",Target defined in the proposal
+10,Outcome columns persons_killed and persons_injured,2979,"Kept for description, excluded from all model features",They are consequences of severity; using them would be data leakage

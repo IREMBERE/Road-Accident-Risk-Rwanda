@@ -1,0 +1,40 @@
+clean rows: 2979 | serious/fatal: 600 (20.1%)
+pedestrian hit         47.0% (n=528)
+car hit                8.2% (n=745)
+no helmet (riders)     41.7% (n=252)
+helmet (riders)        22.3% (n=597)
+dark night             35.0% (n=320)
+daylight               17.2% (n=1936)
+rain                   28.1% (n=530)
+clear                  18.3% (n=2220)
+alcohol                36.7% (n=177)
+Kigali                 17.4% (n=1873)
+other provinces        24.9% (n=1106)
+20:00-23:59            30.3% (n=347)
+10:00-15:59            16.5% (n=824)
+
+Test-set results:
+                              model feature_set  recall  precision    f1  roc_auc
+                  Majority baseline           A   0.000      0.000 0.000    0.500
+Logistic Regression (class weights)           A   0.675      0.389 0.494    0.792
+        Logistic Regression + SMOTE           A   0.608      0.397 0.480    0.777
+      Random Forest (class weights)           A   0.550      0.471 0.508    0.803
+  Gradient Boosting (class weights)           A   0.658      0.427 0.518    0.801
+                  Majority baseline           B   0.000      0.000 0.000    0.500
+Logistic Regression (class weights)           B   0.567      0.301 0.393    0.662
+        Logistic Regression + SMOTE           B   0.558      0.294 0.385    0.653
+      Random Forest (class weights)           B   0.483      0.339 0.399    0.682
+  Gradient Boosting (class weights)           B   0.542      0.310 0.394    0.674
+
+Bootstrap 95% CI:
+feature_set                               model    metric  estimate  ci_low  ci_high
+          A Logistic Regression (class weights)    recall     0.675   0.596    0.762
+          A Logistic Regression (class weights) precision     0.389   0.323    0.457
+          A Logistic Regression (class weights)        f1     0.494   0.425    0.560
+          A Logistic Regression (class weights)   roc_auc     0.792   0.751    0.834
+          B   Gradient Boosting (class weights)    recall     0.542   0.450    0.626
+          B   Gradient Boosting (class weights) precision     0.310   0.247    0.371
+          B   Gradient Boosting (class weights)        f1     0.394   0.323    0.458
+          B   Gradient Boosting (class weights)   roc_auc     0.674   0.619    0.729
+
+planted vs estimated Spearman: 0.9

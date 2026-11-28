@@ -1,0 +1,50 @@
+factor,odds_ratio
+other_party_Pedestrian,5.78
+vehicle_primary_Bicycle,1.93
+alcohol_suspected_Yes,1.87
+helmet_worn_No,1.82
+lighting_Dark night,1.74
+weather_Rain,1.7
+speed_limit_80,1.57
+road_class_National road,1.49
+vehicle_primary_Motorcycle,1.44
+speeding_suspected_Yes,1.41
+other_party_Bicycle,1.35
+road_class_Rural road,1.31
+vehicle_primary_Truck,1.3
+province_Eastern,1.23
+hour_band_Late evening (20-23),1.21
+hour_band_Morning peak (06-09),1.12
+lighting_Dawn/Dusk,1.07
+road_condition_Wet,1.04
+province_Northern,1.03
+other_party_Motorcycle,1.03
+hour_band_Evening peak (16-19),1.02
+road_condition_Dry,0.99
+driver_age,0.99
+speed_limit_60,0.94
+province_Kigali City,0.94
+hour_band_Midday (10-15),0.92
+vehicle_primary_Car,0.9
+province_Southern,0.9
+vehicle_primary_Minibus/taxi,0.9
+weather_Fog,0.89
+lighting_Street-lit night,0.87
+speed_limit_50,0.86
+province_Western,0.83
+weather_Clear,0.8
+other_party_Bus/minibus,0.76
+vehicle_primary_Bus,0.75
+helmet_worn_Yes,0.74
+alcohol_suspected_No,0.71
+hour_band_Night (00-05),0.7
+road_class_Urban street,0.69
+speed_limit_40,0.69
+road_class_Main road,0.66
+lighting_Daylight,0.66
+other_party_Truck,0.66
+other_party_None (single vehicle),0.63
+speeding_suspected_No,0.63
+helmet_worn_Not applicable,0.61
+vehicle_primary_Other,0.4
+other_party_Car,0.35
