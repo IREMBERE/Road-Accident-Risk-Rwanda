@@ -159,5 +159,8 @@ Repeat the analysis on real, de-identified Rwanda National Police crash records.
 
 .AUCA, Big Data Analytics
 
+This project is licensed under the [MIT License](LICENSE).
+
+Copyright (c) 2026 IREMBERE Olivier and Group D, AUCA.
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
