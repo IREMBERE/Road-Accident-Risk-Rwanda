@@ -153,5 +153,9 @@ Repeat the analysis on real, de-identified Rwanda National Police crash records.
 - Pedregosa et al., *Scikit-learn* (JMLR 2011); Chawla et al., *SMOTE* (JAIR 2002); Plotly Python and plotly.js.
 
 ## Team and license
-GROUP: D      Lecturer: ISHIMWE Prince · AUCA, Big Data Analytics
+.GROUP: D      
+
+.Lecturer: ISHIMWE Prince 
+
+.AUCA, Big Data Analytics
 
