@@ -26,43 +26,43 @@ End-of-semester project · Representative: IREMBERE Olivier · Team of 13 studen
 
 ```text
 road-accident-risk-rwanda/
-├── README.md                      <- you are here
-├── requirements.txt               <- Python dependencies
-├── .gitignore
+├── dashboard/
+│   └── road_risk_atlas_dashboard.html        <- the interactive dashboard (Umuhanda), one offline file
 │
 ├── data/
-│   ├── DATA_DICTIONARY.md         <- columns, planted assumptions, data problems added on purpose
+│   ├── DATA_DICTIONARY.md                    <- columns, planted assumptions, data problems added on purpose
 │   ├── raw/
-│   │   └── rwanda_road_crashes_SYNTHETIC.csv      <- raw synthetic data (3,030 rows, deliberately messy)
+│   │   └── rwanda_road_crashes_SYNTHETIC.csv <- raw synthetic data (3,030 rows, deliberately messy)
 │   └── processed/
-│       └── rwanda_crashes_cleaned.csv             <- cleaned data (2,979 rows), created by the notebook
+│       └── rwanda_crashes_cleaned.csv        <- cleaned data (2,979 rows), created by the notebook
 │
-├── src/                           <- reusable scripts
-│   ├── generate_synthetic_data.py <- seeded generator (seed 2026); recreates data/raw exactly
-│   ├── build_dashboard.py         <- builds the dashboard HTML from the notebook results
-│   └── check_consistency.py       <- recomputes headline numbers to cross-check report, slides, dashboard
+├── docs/
+│   ├── README.md                              <- what to place here (report PDF, slides)
+│   └── images/                                <- dashboard screenshots used in this README
 │
 ├── notebooks/
 │   └── Group_D_Rwanda_Road_Safety_Synthetic.ipynb <- cleaning, EDA, tests, models, validation, dashboard build
 │
-├── results/                       <- everything the notebook produces
+├── results/                                   <- everything the notebook produces
 │   ├── tables/
-│   │   ├── cleaning_log.csv                  <- issue, rows affected, action, reason
-│   │   ├── chi_square_results.csv            <- chi-square, Cramér's V, Holm-adjusted p-values
-│   │   ├── model_results_test.csv            <- test-set metrics for every model and feature set
-│   │   ├── bootstrap_ci.csv                  <- 95% bootstrap intervals for the best models
-│   │   ├── threshold_tradeoff.csv            <- recall, precision, false alarms by alarm threshold
+│   │   ├── cleaning_log.csv                   <- issue, rows affected, action, reason
+│   │   ├── chi_square_results.csv             <- chi-square, Cramér's V, Holm-adjusted p-values
+│   │   ├── model_results_test.csv             <- test-set metrics for every model and feature set
+│   │   ├── bootstrap_ci.csv                   <- 95% bootstrap intervals for the best models
+│   │   ├── threshold_tradeoff.csv             <- recall, precision, false alarms by alarm threshold
 │   │   ├── odds_ratios.csv                   <- risk factors as odds ratios
-│   │   └── planted_vs_estimated.csv          <- method validation against the planted effects
-│   ├── figures/                              <- 10 EDA and model charts (PNG)
-│   └── consistency_check_output.txt          <- output of check_consistency.py
+│   │   └── planted_vs_estimated.csv           <- method validation against the planted effects
+│   ├── figures/                               <- 10 EDA and model charts (PNG)
+│   └── consistency_check_output.txt           <- output of check_consistency.py
 │
-├── dashboard/
-│   └── road_risk_atlas_dashboard.html        <- the interactive dashboard (Umuhanda), one offline file
+├── src/                                       <- reusable scripts
+│   ├── generate_synthetic_data.py             <- seeded generator (seed 2026); recreates data/raw exactly
+│   ├── build_dashboard.py                     <- builds the dashboard HTML from the notebook results
+│   └── check_consistency.py                   <- recomputes headline numbers to cross-check report, slides, dashboard
 │
-└── docs/
-    ├── README.md                  <- what to place here (report PDF, slides)
-    └── images/                    <- dashboard screenshots used in this README
+├── .gitignore                                 <- ignore rules for Git
+├── README.md                                   <- you are here
+└── requirements.txt                            <- Python dependencies
 ```
 
 **Data flow:** `data/raw` → notebook cleaning → `data/processed` → EDA, tests and models → `results/` → `src/build_dashboard.py` → `dashboard/`.
