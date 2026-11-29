@@ -5,7 +5,7 @@
 
 **End-of-Semester Project**
 
-
+| | |
 |---|---|
 | **Representative** | IREMBERE Olivier |
 | **Team Size** | 13 Students |
