@@ -158,4 +158,4 @@ Repeat the analysis on real, de-identified Rwanda National Police crash records.
 .Lecturer: ISHIMWE Prince 
 
 .AUCA, Big Data Analytics
-
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
