@@ -1,10 +1,14 @@
 # Road Accident Risk Analysis in Rwanda
 
-**Group D · Public Safety 
-·Big Data Analytics, Adventist University of Central Africa (AUCA)**
-.End-of-semester project 
-·Representative: IREMBERE Olivier 
-·Team of 13 students
+**GROUP D · PUBLIC SAFETY**  
+*Big Data Analytics | Adventist University of Central Africa (AUCA)*
+
+**End-of-Semester Project**
+
+| | |
+|---|---|
+| **Representative** | IREMBERE Olivier |
+| **Team Size** | 13 Students |
 
 > ## ⚠️ This project uses SYNTHETIC data
 > Record-level Rwanda National Police data was not available in time. With our lecturer's approval, we generated a clearly labelled **simulated** dataset with a documented, seeded script. **No row describes a real crash, person, vehicle or location.** The patterns come from assumptions written into the generator, so the results show that our *method* works. They are **not** findings about real road risk in Rwanda. Every output (notebook, charts, dashboard, slides, report) says so.
